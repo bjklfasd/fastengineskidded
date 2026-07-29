@@ -5,7 +5,7 @@ self.__uv$config = (() => {
         prefix: _0xdec("L2ZldGNoL3B1bGwv"),
 
         // CONFIGURE YOUR BARE SERVER HERE
-        bare: "https://mathematical.brunys.xyz/bare/",
+        bare: "BARE_SERVER_URL",
 
         encodeUrl: Ultraviolet.codec.xor.encode,
         decodeUrl: Ultraviolet.codec.xor.decode,
